@@ -6,6 +6,7 @@ Parses and mines haproxy logs and stores to mysql where it can be used to analyz
 ### mysql database and table
 * Copy commands from ha-analyzer.cfg and in config folder to create mysql database and table.
 * Create user with password that has read write access to this database and table.
+
 ### python version
 * Supported python version : 2.7
 * This has been tested on python 2.7 on ubuntu 14.04 LTS.
@@ -14,6 +15,7 @@ Parses and mines haproxy logs and stores to mysql where it can be used to analyz
 * logging : `sudo pip install logging`
 * subprocess : `sudo pip install subprocess`
 * re : `sudo pip install re`
+
 ### Linux utils
 * mysql-connector-python : `sudo apt-get install mysql-connector-python`
 
