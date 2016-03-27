@@ -22,7 +22,7 @@ Parses and mines haproxy logs and stores to mysql where it can be used to analyz
 
 
 ### haproxy setup
-* make sure that haproxy is configured properly where you get the logs like `Mar 27 10:54:10 localhost haproxy[1346]: 127.0.0.1:37939 [27/Mar/2016:10:54:10.098] http-in hello/<NOSRV> 78/-1/-1/-1/78 503 212 - - SC-- 2/2/0/0/0 0/0 "GET /hello HTTP/1.1"`
+* make sure that haproxy is configured properly where you get the logs like `Mar 27 12:50:02 localhost haproxy[1346]: 127.0.0.1:41383 [27/Mar/2016:12:50:00.205] http-in hello/localserver 1825/0/0/13/1838 200 151 - - ---- 2/2/0/0/0 0/0 "GET /hello HTTP/1.1"`
  
 
 # running ha-analyzer
